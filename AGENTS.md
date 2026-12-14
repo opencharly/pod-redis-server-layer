@@ -7,7 +7,7 @@ candy lives in `charly.yml` at the repo root. There is no source tree.
 Canonical files:
 
 - `charly.yml` — the `redis-server-layer:` candy entity (description, `distro`,
-  `port`, `service`, `plan`).
+  `provide`, `service`, `plan`).
 - `.github/workflows/tag-on-merge.yml` — the CalVer tag at every merge commit.
 - `README.md` — user overview only; never agent guidance.
 
