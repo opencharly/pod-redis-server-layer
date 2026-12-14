@@ -11,8 +11,9 @@ redis-server-layer:
                     - redis
                     - iproute
                     - procps-ng
-        port:
-            - 6379
+        provide:
+            endpoint:
+                port-6379: {port: 6379}
         service:
             - name: redis-server
               exec: "/usr/bin/redis-server --bind 0.0.0.0 --port 6379 --protected-mode no --dir /var/lib/harness-redis --save '' --daemonize no"
